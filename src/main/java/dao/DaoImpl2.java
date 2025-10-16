@@ -1,9 +1,11 @@
 package dao;
 import org.springframework.stereotype.Component;
+import org.springframework.context.annotation.Primary;
 import org.springframework.context.annotation.Profile;
 
+@Primary
 @Component("dao2")
-@Profile("dev")
+//@Profile("dev")
 public class DaoImpl2 implements IDao {
 
 	@Override
